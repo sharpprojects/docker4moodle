@@ -29,6 +29,7 @@ services:
       MOODLE_DOCKER_WEB_HOST: ${PROJECT_BASE_URL}
       MOODLE_DOCKER_WEB_PORT: 8008
       MOODLE_DOCKER_PHPUNIT_EXTRAS: "true"
+      MOODLE_DOCKER_TESTUSER_PW: ${TESTUSERPW}
       APACHE_DOCUMENT_ROOT: ${APACHE_DOCUMENT_ROOT}
       PHP_SENDMAIL_PATH: /usr/sbin/sendmail -t -i -S mailhog:1025
       # PHP_INI_SCAN_DIR: "./assets/web/php-ini:/usr/local/etc/php/conf.d"
